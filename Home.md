@@ -15,7 +15,7 @@ The kernel boots on x86-64 (UEFI + BIOS) in QEMU and owns the machine's core:
 its own GDT/IDT, exception handling with diagnostics and backtraces, CPU-feature
 detection, a physical frame allocator, its own page tables, W^X/NX enforcement,
 SMEP/SMAP, stack guard pages, a growable kernel heap, and page-fault
-diagnostics. Latest release: **v0.1.0** (milestone M1).
+diagnostics. Latest release: **v0.2.0** (milestone M2).
 
 ## Start here
 

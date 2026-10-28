@@ -42,6 +42,13 @@ match wins). A recoverable `probe_read` (a one-entry exception table) lets code
 touch a possibly-unmapped address without crashing — the seed of the
 fault-tolerant accessors user-memory access will need in M4. (ADR 0014)
 
-## Still ahead in M2
-- **KASLR** (#47) — randomize the kernel base (needs a position-independent kernel).
-- **docs** (#43) — `docs/architecture/memory-management.md` + threat-model update.
+## KASLR (#47)
+The kernel is built as a position-independent executable (PIE); Limine slides it
+to a random base each boot and applies its RELATIVE relocations. `kmain` logs the
+slide so backtraces stay symbolizable. (ADR 0015) HHDM-base randomization is
+configured but pending a newer Limine protocol revision.
+
+## M2 complete
+All M2 work is merged and released as **v0.2.0**. Full detail:
+[`docs/architecture/memory-management.md`](https://github.com/seedon198/kernel/blob/main/docs/architecture/memory-management.md).
+Next milestone: **M3 — Capabilities & IPC**.
