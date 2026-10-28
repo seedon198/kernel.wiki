@@ -9,8 +9,8 @@ Live tracking: [milestones](https://github.com/seedon198/kernel/milestones).
 | **M0** Foundation | Rust bare-metal build, Limine boot, serial, `xtask run`, CI | ✅ done (v0.0.1) |
 | **M1** Kernel core | GDT/IDT/exceptions, panic+backtrace, logging, memory map, framebuffer | ✅ done (v0.1.0) |
 | **M2** Memory & isolation | frame allocator, paging, W^X/NX, SMEP/SMAP, guards, heap, #PF diagnostics, KASLR | ✅ done (v0.2.0) |
-| **M3** Capabilities & IPC | capability tables, synchronous IPC, the microkernel boundary | 🚧 next |
-| **M4** Scheduling & userspace | threads, preemptive scheduler, ring 3, user memory access | planned |
+| **M3** Capabilities & IPC | capability model: rights, cap space, Untyped/retype, invocation | ✅ done (v0.3.0) |
+| **M4** Scheduling & userspace | threads, scheduler, ring 3, blocking IPC, syscall entry | 🚧 next |
 | **M5** User servers | first user-space server + device manager over IPC | planned |
 | **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | planned |
 | **M7** Security runtime | embedded scripting runtime + first native security tools | planned |

@@ -21,3 +21,5 @@ are made **with the maintainer**, not unilaterally.
 | [0012](https://github.com/seedon198/kernel/blob/main/docs/adr/0012-wx-nx-enforcement.md) | Enforce W^X + NX (kernel image + HHDM) |
 | [0013](https://github.com/seedon198/kernel/blob/main/docs/adr/0013-kernel-heap.md) | Hand-rolled growable free-list kernel heap |
 | [0014](https://github.com/seedon198/kernel/blob/main/docs/adr/0014-page-fault-diagnostics.md) | Page-fault diagnostics + recoverable probes |
+| [0015](https://github.com/seedon198/kernel/blob/main/docs/adr/0015-kaslr.md) | Kernel KASLR via a position-independent image |
+| [0016](https://github.com/seedon198/kernel/blob/main/docs/adr/0016-capability-implementation.md) | Capability implementation (flat cap space, Untyped retype) |

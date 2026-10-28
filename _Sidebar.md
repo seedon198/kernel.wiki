@@ -4,6 +4,7 @@
 - [[Getting Started]]
 - [[Architecture]]
 - [[Memory Management]]
+- [[Capabilities]]
 - [[Roadmap and Status]]
 - [[Design Decisions]]
 

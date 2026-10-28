@@ -15,13 +15,14 @@ The kernel boots on x86-64 (UEFI + BIOS) in QEMU and owns the machine's core:
 its own GDT/IDT, exception handling with diagnostics and backtraces, CPU-feature
 detection, a physical frame allocator, its own page tables, W^X/NX enforcement,
 SMEP/SMAP, stack guard pages, a growable kernel heap, and page-fault
-diagnostics. Latest release: **v0.2.0** (milestone M2).
+diagnostics. Latest release: **v0.3.0** (milestone M3).
 
 ## Start here
 
 - **[[Getting Started]]** — build and run it (macOS / Linux / WSL2; no x86 box needed).
 - **[[Architecture]]** — microkernel design, capabilities, the `hal`/`unsafe` boundary.
 - **[[Memory Management]]** — the M2 virtual-memory and hardening subsystem.
+- **[[Capabilities]]** — the M3 capability model (the security core).
 - **[[Roadmap and Status]]** — milestones M0–M7 and where we are.
 - **[[Design Decisions]]** — the ADR index (why each choice was made).
 
