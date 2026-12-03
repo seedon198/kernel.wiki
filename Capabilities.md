@@ -3,8 +3,8 @@
 The microkernel's security core. Authority is exactly the set of unforgeable
 **capabilities** a task holds — no ambient authority, no "root" — and rights can
 only be **attenuated** when derived, never widened. Full detail:
-[`docs/architecture/capabilities.md`](https://github.com/seedon198/kernel/blob/main/docs/architecture/capabilities.md)
-and [security-model.md](https://github.com/seedon198/kernel/blob/main/docs/architecture/security-model.md).
+[`docs/architecture/capabilities.md`](https://github.com/seedon198/magnetite/blob/main/docs/architecture/capabilities.md)
+and [security-model.md](https://github.com/seedon198/magnetite/blob/main/docs/architecture/security-model.md).
 
 As elsewhere, the pure algebra is a `forbid(unsafe)`, host-tested crate
 (`capability`); the parts touching physical memory live in `hal`.
@@ -30,8 +30,7 @@ naturally-aligned, zeroed storage. Reclamation is whole-region (revoke).
 
 ## Object kinds (#56)
 `Untyped`, `CNode`, `Frame`, `Endpoint`, `Notification`, `AddressSpace` (and
-`Thread` in M4). Each has a storage layout; Endpoint/Notification/AddressSpace
-have storage now, with their behavior arriving in M4.
+`Thread`, `PageTable`). Each has a storage layout.
 
 ## Invocation (#57)
 Everything a task does is **invoke a capability** with a typed `Method`:
@@ -40,6 +39,6 @@ authorizes (kind + required rights) then performs the effect — CNode cap
 management, `FrameIdentify`, `UntypedRetype`, `NotificationSignal`. M4's ring-3
 `syscall` decodes raw registers into a `Method` and calls this same path.
 
-## Deferred to M4 (need threads)
-Blocking synchronous IPC (`Endpoint` send/receive/call), the `syscall` boundary,
-`Thread` objects and user `AddressSpace` mapping, and Untyped splitting/revoke.
+## Added since M3
+Blocking IPC and the `syscall` boundary (M4); revoke, Notification wait, Untyped
+splitting, and user-created `Thread` and `AddressSpace` objects (M5).

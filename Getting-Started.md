@@ -2,7 +2,7 @@
 
 Development works on **macOS (Apple Silicon & Intel)**, **Linux**, and
 **Windows via WSL2** — you do not need an x86 machine. Full detail:
-[`docs/development-environment.md`](https://github.com/seedon198/kernel/blob/main/docs/development-environment.md).
+[`docs/development-environment.md`](https://github.com/seedon198/magnetite/blob/main/docs/development-environment.md).
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ sudo apt install qemu-system-x86 xorriso
 ## Build and run
 
 ```sh
-git clone https://github.com/seedon198/kernel.git && cd kernel
+git clone https://github.com/seedon198/magnetite.git && cd kernel
 cargo xtask build        # cross-compile the kernel to x86_64-unknown-none
 cargo xtask iso          # build a hybrid BIOS+UEFI bootable ISO
 cargo xtask run          # build + boot in QEMU (serial on your terminal)
@@ -42,5 +42,5 @@ cargo clippy -p kernel -p hal --target x86_64-unknown-none -- -D warnings
 ## Contributing
 
 One branch + PR per issue. See
-[`CONTRIBUTING.md`](https://github.com/seedon198/kernel/blob/main/CONTRIBUTING.md)
-and the [Code of Conduct](https://github.com/seedon198/kernel/blob/main/CODE_OF_CONDUCT.md).
+[`CONTRIBUTING.md`](https://github.com/seedon198/magnetite/blob/main/CONTRIBUTING.md)
+and the [Code of Conduct](https://github.com/seedon198/magnetite/blob/main/CODE_OF_CONDUCT.md).

@@ -1,12 +1,12 @@
-# kernel — project wiki
+# Magnetite project wiki
 
 A from-scratch, security-focused **x86-64 microkernel** in Rust: hardened and
 capability-based, the foundation of a security/pentesting OS. For **authorized**
 security research and testing only.
 
 > This wiki is a navigable overview. The canonical, versioned docs live in the
-> repository under [`docs/`](https://github.com/seedon198/kernel/tree/main/docs)
-> and the [ADRs](https://github.com/seedon198/kernel/tree/main/docs/adr); this
+> repository under [`docs/`](https://github.com/seedon198/magnetite/tree/main/docs)
+> and the [ADRs](https://github.com/seedon198/magnetite/tree/main/docs/adr); this
 > wiki summarizes them and links out.
 
 ## What exists today
@@ -14,8 +14,10 @@ security research and testing only.
 The kernel boots on x86-64 (UEFI + BIOS) in QEMU and owns the machine's core:
 its own GDT/IDT, exception handling with diagnostics and backtraces, CPU-feature
 detection, a physical frame allocator, its own page tables, W^X/NX enforcement,
-SMEP/SMAP, stack guard pages, a growable kernel heap, and page-fault
-diagnostics. Latest release: **v0.3.0** (milestone M3).
+SMEP/SMAP, stack guard pages, a growable kernel heap, page-fault diagnostics,
+capabilities, threads, ring 3 and synchronous IPC. Latest release: **v0.4.0**
+(milestone M4). M5 is in progress: the root task loads a program, runs it as a
+server, calls it and stops it.
 
 ## Start here
 
@@ -28,6 +30,6 @@ diagnostics. Latest release: **v0.3.0** (milestone M3).
 
 ## Links
 
-- Repository: https://github.com/seedon198/kernel
-- Releases: https://github.com/seedon198/kernel/releases
-- Milestones: https://github.com/seedon198/kernel/milestones
+- Repository: https://github.com/seedon198/magnetite
+- Releases: https://github.com/seedon198/magnetite/releases
+- Milestones: https://github.com/seedon198/magnetite/milestones

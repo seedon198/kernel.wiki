@@ -50,5 +50,5 @@ configured but pending a newer Limine protocol revision.
 
 ## M2 complete
 All M2 work is merged and released as **v0.2.0**. Full detail:
-[`docs/architecture/memory-management.md`](https://github.com/seedon198/kernel/blob/main/docs/architecture/memory-management.md).
-Next milestone: **M3 — Capabilities & IPC**.
+[`docs/architecture/memory-management.md`](https://github.com/seedon198/magnetite/blob/main/docs/architecture/memory-management.md).
+Current progress: [[Roadmap and Status]].

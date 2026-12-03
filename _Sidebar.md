@@ -1,4 +1,4 @@
-### kernel wiki
+### Magnetite wiki
 
 - [[Home]]
 - [[Getting Started]]
@@ -9,6 +9,6 @@
 - [[Design Decisions]]
 
 ---
-- [Repository](https://github.com/seedon198/kernel)
-- [Docs](https://github.com/seedon198/kernel/tree/main/docs)
-- [ADRs](https://github.com/seedon198/kernel/tree/main/docs/adr)
+- [Repository](https://github.com/seedon198/magnetite)
+- [Docs](https://github.com/seedon198/magnetite/tree/main/docs)
+- [ADRs](https://github.com/seedon198/magnetite/tree/main/docs/adr)

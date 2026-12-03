@@ -1,8 +1,8 @@
 # Roadmap and Status
 
 Full roadmap with hardening goals:
-[`docs/roadmap.md`](https://github.com/seedon198/kernel/blob/main/docs/roadmap.md).
-Live tracking: [milestones](https://github.com/seedon198/kernel/milestones).
+[`docs/roadmap.md`](https://github.com/seedon198/magnetite/blob/main/docs/roadmap.md).
+Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 
 | Milestone | Goal | Status |
 |---|---|---|
@@ -10,10 +10,18 @@ Live tracking: [milestones](https://github.com/seedon198/kernel/milestones).
 | **M1** Kernel core | GDT/IDT/exceptions, panic+backtrace, logging, memory map, framebuffer | ✅ done (v0.1.0) |
 | **M2** Memory & isolation | frame allocator, paging, W^X/NX, SMEP/SMAP, guards, heap, #PF diagnostics, KASLR | ✅ done (v0.2.0) |
 | **M3** Capabilities & IPC | capability model: rights, cap space, Untyped/retype, invocation | ✅ done (v0.3.0) |
-| **M4** Scheduling & userspace | threads, scheduler, ring 3, blocking IPC, syscall entry | 🚧 next |
-| **M5** User servers | first user-space server + device manager over IPC | planned |
+| **M4** Scheduling & userspace | threads, scheduler, ring 3, blocking IPC, syscall entry | ✅ done (v0.4.0) |
+| **M5** User servers | first user-space server + device manager over IPC | 🚧 in progress |
 | **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | planned |
 | **M7** Security runtime | embedded scripting runtime + first native security tools | planned |
+
+## M5 so far
+
+- Capability revoke through a derivation tree
+- Notification wait, Untyped splitting, user-built CNodes, address spaces and threads
+- The root task loads and starts a program
+- The server runtime library
+- Next: the device manager and PCI enumeration
 
 ## M2 detail
 
