@@ -31,3 +31,4 @@ are made **with the maintainer**, not unilaterally.
 | [0022](https://github.com/seedon198/magnetite/blob/main/docs/adr/0022-notification-wait.md) | Notification wait: `Recv` on a Notification capability |
 | [0023](https://github.com/seedon198/magnetite/blob/main/docs/adr/0023-user-threads-and-address-spaces.md) | User-created threads and address spaces |
 | [0024](https://github.com/seedon198/magnetite/blob/main/docs/adr/0024-user-space-loader.md) | The root task loads programs |
+| [0025](https://github.com/seedon198/magnetite/blob/main/docs/adr/0025-pci-configuration-access.md) | Read-only PCI configuration space for a device manager |

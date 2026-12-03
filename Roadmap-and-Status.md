@@ -21,7 +21,8 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 - Notification wait, Untyped splitting, user-built CNodes, address spaces and threads
 - The root task loads and starts a program
 - The server runtime library
-- Next: the device manager and PCI enumeration
+- The device manager, listing PCI devices
+- Next: a serial driver as a server
 
 ## M2 detail
 
