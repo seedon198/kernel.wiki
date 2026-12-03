@@ -17,7 +17,7 @@ detection, a physical frame allocator, its own page tables, W^X/NX enforcement,
 SMEP/SMAP, stack guard pages, a growable kernel heap, page-fault diagnostics,
 capabilities, threads, ring 3 and synchronous IPC. Latest release: **v0.4.0**
 (milestone M4). M5 is in progress: the root task loads a program, runs it as a
-server, calls it and stops it; a device manager lists the PCI devices.
+server, calls it and stops it; a device manager lists the PCI devices, and a serial driver runs as a server.
 
 ## Start here
 

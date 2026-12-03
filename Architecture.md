@@ -22,7 +22,7 @@ Full docs: [`docs/architecture/`](https://github.com/seedon198/magnetite/tree/ma
 | `libs/frame-alloc` | bitmap physical-frame allocator policy | `forbid(unsafe)`, host-tested |
 | `libs/page-table` | page-table entry/flag/address math + #PF decode | `forbid(unsafe)`, host-tested |
 | `libs/capability`, `libs/sched`, `libs/ipc` | capability, scheduling and IPC logic | `forbid(unsafe)`, host-tested |
-| `libs/elf`, `libs/loader`, `libs/server`, `libs/acpi`, `libs/pci` | image validation, program loading, server runtime, PCI discovery | `forbid(unsafe)`, host-tested |
+| `libs/elf`, `libs/loader`, `libs/server`, `libs/acpi`, `libs/pci`, `libs/uart` | image validation, program loading, server runtime, PCI discovery, serial driver logic | `forbid(unsafe)`, host-tested |
 | `libs/sys` | the user side of the system calls | audited `unsafe` in `arch.rs` |
 
 *The kernel's only `unsafe` exception is `kernel/src/boot/` (bootloader/linker

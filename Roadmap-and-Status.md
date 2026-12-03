@@ -22,7 +22,8 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 - The root task loads and starts a program
 - The server runtime library
 - The device manager, listing PCI devices
-- Next: a serial driver as a server
+- A serial driver on COM2, running as a server
+- Next: a root server that keeps the user-space servers running
 
 ## M2 detail
 
