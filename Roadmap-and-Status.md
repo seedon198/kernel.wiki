@@ -12,7 +12,7 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 | **M3** Capabilities & IPC | capability model: rights, cap space, Untyped/retype, invocation | ✅ done (v0.3.0) |
 | **M4** Scheduling & userspace | threads, scheduler, ring 3, blocking IPC, syscall entry | ✅ done (v0.4.0) |
 | **M5** User servers | first user-space server + device manager over IPC | ✅ done (v0.5.0) |
-| **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | planned |
+| **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | next |
 | **M7** Security runtime | embedded scripting runtime + first native security tools | planned |
 
 ## M5 detail
