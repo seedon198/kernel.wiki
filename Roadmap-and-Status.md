@@ -22,7 +22,8 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 - A task can claim a PCI device and reach its registers
 - A claimed device can DMA to the frames its driver maps, and nowhere else
 - A virtio disk driver runs as a server and reads and writes sectors
-- Next: a virtio network driver
+- A virtio network driver sends and receives Ethernet frames
+- Next: real NIC drivers, other hardware drivers and the network stack
 
 ## M5 detail
 
