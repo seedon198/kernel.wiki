@@ -12,8 +12,13 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 | **M3** Capabilities & IPC | capability model: rights, cap space, Untyped/retype, invocation | ✅ done (v0.3.0) |
 | **M4** Scheduling & userspace | threads, scheduler, ring 3, blocking IPC, syscall entry | ✅ done (v0.4.0) |
 | **M5** User servers | first user-space server + device manager over IPC | ✅ done (v0.5.0) |
-| **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | next |
+| **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | 🚧 in progress |
 | **M7** Security runtime | embedded scripting runtime + first native security tools | planned |
+
+## M6 so far
+
+- An Intel IOMMU blocks all DMA by default
+- Next: capabilities for device registers, configuration writes and DMA memory
 
 ## M5 detail
 
