@@ -33,3 +33,4 @@ are made **with the maintainer**, not unilaterally.
 | [0024](https://github.com/seedon198/magnetite/blob/main/docs/adr/0024-user-space-loader.md) | The root task loads programs |
 | [0025](https://github.com/seedon198/magnetite/blob/main/docs/adr/0025-pci-configuration-access.md) | Read-only PCI configuration space for a device manager |
 | [0026](https://github.com/seedon198/magnetite/blob/main/docs/adr/0026-io-port-capability.md) | An I/O port capability, and a serial driver in user space |
+| [0027](https://github.com/seedon198/magnetite/blob/main/docs/adr/0027-root-server.md) | A root server that keeps the servers running, with boot checks in a separate task |

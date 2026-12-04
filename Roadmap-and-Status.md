@@ -23,7 +23,8 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 - The server runtime library
 - The device manager, listing PCI devices
 - A serial driver on COM2, running as a server
-- Next: a root server that keeps the user-space servers running
+- A root server that keeps the device manager and serial driver running
+- Next: release v0.5.0
 
 ## M2 detail
 
