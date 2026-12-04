@@ -18,6 +18,7 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 ## M6 so far
 
 - An Intel IOMMU blocks all DMA by default
+- Interrupt remapping blocks every device interrupt
 - Next: capabilities for device registers, configuration writes and DMA memory
 
 ## M5 detail

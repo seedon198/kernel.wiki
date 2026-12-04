@@ -17,7 +17,7 @@ detection, a physical frame allocator, its own page tables, W^X/NX enforcement,
 SMEP/SMAP, stack guard pages, a growable kernel heap, page-fault diagnostics,
 capabilities, threads, ring 3 and synchronous IPC. Latest release: **v0.5.0**
 (milestone M5). In M5, the root task loads a program, runs it as a
-server, calls it and stops it; a device manager lists the PCI devices, a serial driver runs as a server, and a root server keeps both running. M6, devices and network, is in progress: an Intel IOMMU now blocks all DMA by default.
+server, calls it and stops it; a device manager lists the PCI devices, a serial driver runs as a server, and a root server keeps both running. M6, devices and network, is in progress: an Intel IOMMU now blocks all DMA and device interrupts by default.
 
 ## Start here
 
