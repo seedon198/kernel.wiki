@@ -21,7 +21,8 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 - Interrupt remapping blocks every device interrupt
 - A task can claim a PCI device and reach its registers
 - A claimed device can DMA to the frames its driver maps, and nowhere else
-- Next: a virtio disk driver
+- A virtio disk driver runs as a server and reads and writes sectors
+- Next: a virtio network driver
 
 ## M5 detail
 
