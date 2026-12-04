@@ -19,7 +19,8 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 
 - An Intel IOMMU blocks all DMA by default
 - Interrupt remapping blocks every device interrupt
-- Next: capabilities for device registers, configuration writes and DMA memory
+- A task can claim a PCI device and reach its registers
+- Next: DMA mappings for a claimed device
 
 ## M5 detail
 

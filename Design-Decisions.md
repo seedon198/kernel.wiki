@@ -36,3 +36,4 @@ are made **with the maintainer**, not unilaterally.
 | [0027](https://github.com/seedon198/magnetite/blob/main/docs/adr/0027-root-server.md) | A root server that keeps the servers running, with boot checks in a separate task |
 | [0028](https://github.com/seedon198/magnetite/blob/main/docs/adr/0028-iommu-default-deny.md) | An Intel IOMMU that blocks all DMA by default |
 | [0029](https://github.com/seedon198/magnetite/blob/main/docs/adr/0029-interrupt-remapping.md) | Interrupt remapping that blocks every device interrupt |
+| [0030](https://github.com/seedon198/magnetite/blob/main/docs/adr/0030-pci-device-capability.md) | A capability for one PCI function |
