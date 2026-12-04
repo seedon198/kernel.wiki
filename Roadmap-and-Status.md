@@ -11,11 +11,11 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 | **M2** Memory & isolation | frame allocator, paging, W^X/NX, SMEP/SMAP, guards, heap, #PF diagnostics, KASLR | ✅ done (v0.2.0) |
 | **M3** Capabilities & IPC | capability model: rights, cap space, Untyped/retype, invocation | ✅ done (v0.3.0) |
 | **M4** Scheduling & userspace | threads, scheduler, ring 3, blocking IPC, syscall entry | ✅ done (v0.4.0) |
-| **M5** User servers | first user-space server + device manager over IPC | 🚧 in progress |
+| **M5** User servers | first user-space server + device manager over IPC | ✅ done (v0.5.0) |
 | **M6** Devices & network | virtio + NIC drivers (as servers), the network stack | planned |
 | **M7** Security runtime | embedded scripting runtime + first native security tools | planned |
 
-## M5 so far
+## M5 detail
 
 - Capability revoke through a derivation tree
 - Notification wait, Untyped splitting, user-built CNodes, address spaces and threads
@@ -24,7 +24,7 @@ Live tracking: [milestones](https://github.com/seedon198/magnetite/milestones).
 - The device manager, listing PCI devices
 - A serial driver on COM2, running as a server
 - A root server that keeps the device manager and serial driver running
-- Next: release v0.5.0
+- Released as v0.5.0; M6 is next
 
 ## M2 detail
 

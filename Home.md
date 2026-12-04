@@ -15,9 +15,9 @@ The kernel boots on x86-64 (UEFI + BIOS) in QEMU and owns the machine's core:
 its own GDT/IDT, exception handling with diagnostics and backtraces, CPU-feature
 detection, a physical frame allocator, its own page tables, W^X/NX enforcement,
 SMEP/SMAP, stack guard pages, a growable kernel heap, page-fault diagnostics,
-capabilities, threads, ring 3 and synchronous IPC. Latest release: **v0.4.0**
-(milestone M4). M5 is in progress: the root task loads a program, runs it as a
-server, calls it and stops it; a device manager lists the PCI devices, a serial driver runs as a server, and a root server keeps both running. The v0.5.0 release is next.
+capabilities, threads, ring 3 and synchronous IPC. Latest release: **v0.5.0**
+(milestone M5). In M5, the root task loads a program, runs it as a
+server, calls it and stops it; a device manager lists the PCI devices, a serial driver runs as a server, and a root server keeps both running. M6, devices and network, is next.
 
 ## Start here
 
